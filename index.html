@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cloudflare Clone — Demo Landing Page</title>
+  <meta name="description" content="A demo clone of Cloudflare's marketing landing page, built for Vercel deployment testing." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== Disclaimer Banner ===== -->
+  <div class="disclaimer">
+    <div class="container">
+      <p><strong>⚠ Demo / Clone</strong> — This is NOT the official Cloudflare website. Built for educational &amp; testing purposes only.</p>
+    </div>
+  </div>
+
+  <!-- ===== Navigation ===== -->
+  <nav class="navbar" role="navigation" aria-label="Main navigation">
+    <div class="container">
+      <a href="#" class="logo" aria-label="Cloudflare Clone Home">
+        <!-- Logo SVG -->
+        <svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect width="36" height="36" rx="8" fill="#F48120"/>
+          <path d="M10 20.5C10 18.5 11.5 16.5 14 16.5C14.2 14.2 15.8 12 19 12C21.8 12 23.5 14 23.8 16.2C26.2 16.5 28 18 28 20.5C28 22.5 26.5 24 24.5 24H11.5C10.5 24 10 23 10 22V20.5Z" fill="white"/>
+        </svg>
+        <span class="logo-text">Cloud<span>Clone</span></span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#features">Features</a></li>
+        <li><a href="#stats">Why Us</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="#" class="nav-cta">Get Started</a></li>
+      </ul>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===== Hero Section ===== -->
+  <section class="hero" aria-label="Hero section">
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 0C3.6 0 0 3.6 0 8s3.6 8 8 8 8-3.6 8-8-3.6-8-8-8zm3.5 6.7l-4 4c-.2.2-.4.3-.7.3s-.5-.1-.7-.3l-2-2c-.4-.4-.4-1 0-1.4s1-.4 1.4 0L6.8 8.6l3.3-3.3c.4-.4 1-.4 1.4 0 .3.4.3 1 0 1.4z"/></svg>
+          Now available on Vercel
+        </div>
+        <h1>Build &amp; protect<br/>your <span>digital presence</span></h1>
+        <p>
+          A production-ready clone demonstrating modern web architecture — 
+          fast, secure, and globally distributed. Ready for deployment testing.
+        </p>
+        <div class="hero-actions">
+          <a href="#" class="btn btn-primary">
+            Start Free Trial
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3l5 5-5 5"/></svg>
+          </a>
+          <a href="#" class="btn btn-secondary">
+            View Demo
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="hero-card">
+          <div class="hero-card-header">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+          </div>
+          <div class="hero-card-stats">
+            <div class="stat-item-small">
+              <div class="label">Global Latency</div>
+              <div class="value green">12ms <span class="trend">↓ 40%</span></div>
+            </div>
+            <div class="stat-item-small">
+              <div class="label">Uptime</div>
+              <div class="value green">99.99%</div>
+            </div>
+            <div class="stat-item-small">
+              <div class="label">Edge Requests</div>
+              <div class="value orange">2.4M</div>
+            </div>
+            <div class="stat-item-small">
+              <div class="label">Data Centers</div>
+              <div class="value">330+</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Trust Bar ===== -->
+  <section class="trust-bar" aria-label="Trusted by companies">
+    <div class="container">
+      <p>Trusted by leading teams worldwide</p>
+      <div class="trust-logos">
+        <!-- Simple placeholder brand logos as inline SVGs -->
+        <svg viewBox="0 0 120 28" xmlns="http://www.w3.org/2000/svg">
+          <rect y="8" width="22" height="12" rx="3" fill="#CBD5E1"/>
+          <rect x="28" y="4" width="22" height="20" rx="3" fill="#CBD5E1"/>
+          <rect x="56" y="10" width="22" height="8" rx="3" fill="#CBD5E1"/>
+          <rect x="84" y="6" width="22" height="16" rx="3" fill="#CBD5E1"/>
+          <rect x="112" y="4" width="16" height="20" rx="3" fill="#CBD5E1"/>
+        </svg>
+        <svg viewBox="0 0 120 28" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="11" cy="11" r="8" fill="#CBD5E1"/>
+          <circle cx="36" cy="11" r="8" fill="#CBD5E1"/>
+          <circle cx="61" cy="11" r="8" fill="#CBD5E1"/>
+          <circle cx="86" cy="11" r="8" fill="#CBD5E1"/>
+          <circle cx="111" cy="11" r="8" fill="#CBD5E1"/>
+        </svg>
+        <svg viewBox="0 0 120 28" xmlns="http://www.w3.org/2000/svg">
+          <rect x="4" y="4" width="12" height="20" rx="2" fill="#CBD5E1"/>
+          <rect x="22" y="4" width="12" height="20" rx="2" fill="#CBD5E1"/>
+          <rect x="40" y="4" width="12" height="20" rx="2" fill="#CBD5E1"/>
+          <rect x="58" y="4" width="12" height="20" rx="2" fill="#CBD5E1"/>
+          <rect x="76" y="4" width="12" height="20" rx="2" fill="#CBD5E1"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Stats Section ===== -->
+  <section class="stats-section" id="stats" aria-label="Company statistics">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-card">
+          <h3>330+</h3>
+          <p>Global edge locations serving content with ultra-low latency</p>
+        </div>
+        <div class="stat-card">
+          <h3>99.99%</h3>
+          <p>Guaranteed uptime SLA for enterprise-grade reliability</p>
+        </div>
+        <div class="stat-card">
+          <h3>25M+</h3>
+          <p>Internet properties protected and accelerated worldwide</p>
+        </div>
+        <div class="stat-card">
+          <h3>180 Tbps</h3>
+          <p>Network capacity handling traffic from every corner of the globe</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Features Section ===== -->
+  <section class="features" id="features" aria-label="Features">
+    <div class="container">
+      <div class="section-header">
+        <h2>Everything you need to <span>perform</span> online</h2>
+        <p>
+          A comprehensive platform combining performance, security, and 
+          reliability — all from a single control plane.
+        </p>
+      </div>
+
+      <div class="features-grid">
+        <!-- Feature 1 -->
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          </div>
+          <h3>Global Edge Network</h3>
+          <p>
+            Deploy your applications across 330+ cities worldwide. Automatic 
+            content optimization and intelligent routing ensure every visitor 
+            gets the fastest experience possible.
+          </p>
+          <a href="#">Learn more →</a>
+        </div>
+
+        <!-- Feature 2 -->
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+          </div>
+          <h3>Advanced Security</h3>
+          <p>
+            Enterprise-grade DDoS mitigation, WAF, bot management, and SSL/TLS 
+            encryption. Protect your applications from the most sophisticated 
+            threats at the network edge.
+          </p>
+          <a href="#">Learn more →</a>
+        </div>
+
+        <!-- Feature 3 -->
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+          </div>
+          <h3>Performance Optimization</h3>
+          <p>
+            Automatic image optimization, lazy loading, prefetching, and 
+            intelligent caching. Deliver pages that load in milliseconds 
+            on any device, anywhere.
+          </p>
+          <a href="#">Learn more →</a>
+        </div>
+
+        <!-- Feature 4 -->
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          </div>
+          <h3>Email &amp; DNS Security</h3>
+          <p>
+            Secure email gateways, DMARC management, and blazing-fast 
+            DNS resolution with built-in DDoS protection and DNSSEC.
+          </p>
+          <a href="#">Learn more →</a>
+        </div>
+
+        <!-- Feature 5 -->
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+          </div>
+          <h3>Developer Platform</h3>
+          <p>
+            Deploy serverless functions, storage, and full-stack applications 
+            with Workers, Pages, and R2. Build at the edge with zero cold starts.
+          </p>
+          <a href="#">Learn more →</a>
+        </div>
+
+        <!-- Feature 6 -->
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+          </div>
+          <h3>Zero Trust &amp; SASE</h3>
+          <p>
+            Secure hybrid work with Zero Trust network access, secure web 
+            gateway, and cloud access security broker — all unified in one 
+            platform.
+          </p>
+          <a href="#">Learn more →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CTA Section ===== -->
+  <section class="cta-section" aria-label="Call to action">
+    <div class="container">
+      <h2>Ready to get started?</h2>
+      <p>
+        Join millions of customers who trust this platform to accelerate 
+        and protect their online presence.
+      </p>
+      <a href="#" class="btn btn-primary">
+        Start Free Trial
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3l5 5-5 5"/></svg>
+      </a>
+    </div>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer" aria-label="Footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="logo">
+            <svg width="32" height="32" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect width="36" height="36" rx="8" fill="#F48120"/>
+              <path d="M10 20.5C10 18.5 11.5 16.5 14 16.5C14.2 14.2 15.8 12 19 12C21.8 12 23.5 14 23.8 16.2C26.2 16.5 28 18 28 20.5C28 22.5 26.5 24 24.5 24H11.5C10.5 24 10 23 10 22V20.5Z" fill="white"/>
+            </svg>
+            <span class="logo-text">Cloud<span>Clone</span></span>
+          </a>
+          <p>
+            A demonstration clone of a modern cloud platform landing page. 
+            Built for educational and Vercel deployment testing purposes.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Product</h4>
+          <ul>
+            <li><a href="#">Edge Network</a></li>
+            <li><a href="#">Security</a></li>
+            <li><a href="#">Performance</a></li>
+            <li><a href="#">Developer Platform</a></li>
+            <li><a href="#">Zero Trust</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Solutions</h4>
+          <ul>
+            <li><a href="#">Enterprise</a></li>
+            <li><a href="#">Startups</a></li>
+            <li><a href="#">E-commerce</a></li>
+            <li><a href="#">Media &amp; Streaming</a></li>
+            <li><a href="#">Healthcare</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="#">Documentation</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Community</a></li>
+            <li><a href="#">Status</a></li>
+            <li><a href="#">API Reference</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Press</a></li>
+            <li><a href="#">Partners</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 CloudClone. This is a demo landing page — not affiliated with Cloudflare, Inc.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Cookie Settings</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== Mobile Menu Toggle Script ===== -->
+  <script>
+    const toggle = document.getElementById('menuToggle');
+    const navLinks = document.getElementById('navLinks');
+    if (toggle && navLinks) {
+      toggle.addEventListener('click', () => {
+        const expanded = toggle.getAttribute('aria-expanded') === 'true' ? false : true;
+        toggle.setAttribute('aria-expanded', expanded);
+        navLinks.classList.toggle('active');
+        // Animate hamburger
+        const spans = toggle.querySelectorAll('span');
+        if (expanded) {
+          spans[0].style.transform = 'rotate(45deg) translate(5px, 5px)';
+          spans[1].style.opacity = '0';
+          spans[2].style.transform = 'rotate(-45deg) translate(5px, -5px)';
+        } else {
+          spans[0].style.transform = 'none';
+          spans[1].style.opacity = '1';
+          spans[2].style.transform = 'none';
+        }
+      });
+    }
+  </script>
+
+</body>
+</html>
